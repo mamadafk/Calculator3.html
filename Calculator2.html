@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <style>
+            body{
+background: radial-gradient(
+circle at top left , #4240ac 0%,
+        #493c78 55%,
+        #202b40 100%);
+
+display: grid;
+margin: 0;
+min-height: 100vh;
+place-items: center;
+font-family: Arial, Helvetica, sans-serif;
+
+}
+
+
+.buttons input:hover{
+background: #f07eff;
+
+}
+.buttons input:active{
+background: #c558e6;
+transform: scale(0.96);
+}
+
+
+
+#namayesh{
+    background:#c4aeff;
+    border: 1px solid rgb(0, 0, 0);
+    outline: none;
+    border-radius: 12px;
+    color: black;
+    text-align: right;
+    padding: 10px 15px;
+    font-size: 22px;
+    width: 100%;
+    box-sizing: border-box;
+    
+}
+
+
+.buttons{
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    grid-template-areas:
+    "one two three"
+    "four five six"
+    "seven eight nine"
+    "zero plus mines"
+    " zarb slash dot"
+    "mosavi . cc ";
+    gap: 5px;
+    min-height: 50vh;
+    margin-top: 15px;
+   
+}
+
+
+
+.buttons input{
+    width:100% ;
+    min-width:0;
+    min-height: 60px;
+    box-sizing: border-box;
+    font-weight: bold;
+    background:#c4b5e8; 
+    color: #292044;
+    font-size: 23px;
+    border: none;
+    outline: none;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: background 0.15s;
+
+}
+
+
+
+.all{
+    width: 95%;
+    max-width: 700px;
+    min-height: 70vh;
+    padding: 20px;
+    border-radius: 20px;
+    background: rgb(28, 27, 31);
+    box-sizing: border-box;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.4);
+}
+
+@media (max-width: 480px) {
+    .all {
+        width: 95%;
+        padding: 12px;
+        min-height: 65vh;
+    }
+
+    .buttons {
+        gap: 7px;
+    }
+
+    .buttons input {
+        font-size: 16px;
+    }
+}
+
+#one{grid-area:one ;}
+#two{grid-area:two ;}
+#three{grid-area:three ;}
+#four{grid-area: four;}
+#five{grid-area:five ;}
+#six{grid-area:six ;}
+#seven{grid-area:seven ;}
+#eight{grid-area:eight ;}
+#nine{grid-area:nine ;}
+#plus{grid-area:plus ;}
+#mines{grid-area:mines ;}
+#zero{grid-area:zero ;}
+#dot{grid-area:dot ;}
+#slash{grid-area:slash ;}
+#zarb{grid-area:zarb ;}
+#mosavi{grid-area:mosavi ;}
+#cc{grid-area:cc ;}
+#mosavi {
+    grid-area: mosavi;
+    grid-column: span 2;
+}
+        </style>
+        <meta charset="UTF-8">
+        <title>ماشین حساب</title>
+        
+    </head>
+    <body>
+        <div class="all">
+            <div id="result">
+                <input id="namayesh"  type="text"  readonly>
+            </div>
+
+            <div class="buttons" >
+                <input type="button" value="1" id="one">
+                <input type="button" value="2" id="two">
+                <input type="button" value="3" id="three">
+                <input type="button" value="4" id="four">
+                <input type="button" value="5" id="five">
+                <input type="button" value="6" id="six">
+                <input type="button" value="7" id="seven">
+                <input type="button" value="8" id="eight">
+                <input type="button" value="9" id="nine">
+                <input type="button" value="0" id="zero">
+            
+                <input type="button" value="+" id="plus">
+                <input type="button" value="–" id="mines">
+                <input type="button" value="×" id="zarb">
+                <input type="button" value="÷" id="slash">
+                <input type="button" value="C" id="cc">
+                <input type="button" value="=" id="mosavi">
+                <input type="button" value="." id="dot">
+            
+            </div>
+            
+        </div>
+        <script src="Calculator.js"></script>
+    </body>
+</html>
